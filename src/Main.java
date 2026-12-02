@@ -1,8 +1,9 @@
 import solver.ISolver;
 import solver.SolverDay1;
+import solver.SolverDay2;
 
 void main() {
-    ISolver solver = new SolverDay1();
+    ISolver solver = new SolverDay2();
 
     try {
         solver.solve();
