@@ -1,10 +1,7 @@
-import solver.ISolver;
-import solver.SolverDay1;
-import solver.SolverDay2;
-import solver.SolverDay3;
+import solver.*;
 
 void main() {
-    ISolver solver = new SolverDay3();
+    ISolver solver = new SolverDay4();
 
     try {
         solver.solve();
