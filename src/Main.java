@@ -1,7 +1,7 @@
 import solver.*;
 
 void main() {
-    ISolver solver = new SolverDay4();
+    ISolver solver = new SolverDay5();
 
     try {
         solver.solve();
